@@ -23,7 +23,7 @@
   <section id="about" class="wrap">
     <h2>About</h2>
     @for (p of bio; track p) {
-      <p>{{ p }}</p>
+    <p>{{ p }}</p>
     }
     <blockquote>
       “{{ quote.text }}”
@@ -32,13 +32,13 @@
   </section>
 
   <section id="music" class="wrap">
-    <h2>Music</h2>
+    <h2>Discography</h2>
     <div class="grid releases">
       @for (r of releases; track r.title) {
-        <a class="release" [href]="r.url" target="_blank" rel="noopener">
-          <img [src]="r.cover" [alt]="r.title + ' cover art'" loading="lazy" />
-          <span>{{ r.title }}</span>
-        </a>
+      <a class="release" [href]="r.url" target="_blank" rel="noopener">
+        <img [src]="r.cover" [alt]="r.title + ' cover art'" loading="lazy" />
+        <span>{{ r.title }}@if (r.year) { ({{ r.year }}) }</span>
+      </a>
       }
     </div>
     <p class="streaming">
@@ -51,7 +51,7 @@
     <h2>Photos</h2>
     <div class="grid photos">
       @for (p of photos; track p.src) {
-        <img [src]="p.src" [alt]="p.alt" loading="lazy" />
+      <img [src]="p.src" [alt]="p.alt" loading="lazy" />
       }
     </div>
   </section>
@@ -60,14 +60,15 @@
     <h2>Shows</h2>
     <h3>Upcoming</h3>
     @if (upcoming.length) {
-      <ul class="show-list">
-        @for (s of upcoming; track s) {
-          <li>{{ s.text }}</li>
-        }
-      </ul>
+    <ul class="show-list">
+      @for (s of upcoming; track s) {
+      <li>{{ s.text }}</li>
+      }
+    </ul>
     } @else {
-      <p>No upcoming dates announced yet. Follow on
-        <a [href]="links.instagram" target="_blank" rel="noopener">Instagram</a> for updates.</p>
+    <p>No upcoming dates announced yet. Follow on
+      <a [href]="links.instagram" target="_blank" rel="noopener">Instagram</a> for updates.
+    </p>
     }
   </section>
 </main>

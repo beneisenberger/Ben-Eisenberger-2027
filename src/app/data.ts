@@ -27,16 +27,17 @@ export interface Release {
 }
 
 export const releases: Release[] = [
-  { title: 'Ben Eisenberger Chamber Group', cover: 'assets/images/BECG_02.jpg', url: 'https://beneisenberger.bandcamp.com/album/ben-eisenberger-chamber-group' },
+  { title: 'Ben Eisenberger Chamber Group', year: '2025', cover: 'assets/images/BECG_02.jpg', url: 'https://beneisenberger.bandcamp.com/album/ben-eisenberger-chamber-group' },
   { title: 'Soloists', year: '2020', cover: 'assets/images/soloists.jpg', url: 'https://beneisenberger.bandcamp.com/album/soloists' },
-  { title: 'Screaming Plastic', year: '2019', cover: 'assets/images/screaming-plastic.jpg', url: 'https://screamingplastic.bandcamp.com/album/screaming-plastic-2' },
-  { title: 'Three Islands', cover: 'assets/images/three-islands.jpg', url: 'https://beneisenberger.bandcamp.com/album/three-islands' },
-  { title: 'Fifi Nono', cover: 'assets/images/fifi-nono.jpg', url: 'https://beneisenberger.bandcamp.com/albums/soloists' },
-  { title: 'Nowhere (Hussies)', cover: 'assets/images/nowhere.jpg', url: 'https://hussies.bandcamp.com/album/nowhere' },
-  { title: 'Songs for the Anxious', cover: 'assets/images/songs-for-the-anxious.jpg', url: 'https://beneisenberger.bandcamp.com/albums/soloists' },
-  { title: 'Live Improvisations II', cover: 'assets/images/live-improvisations-2.jpg', url: 'https://beneisenberger.bandcamp.com/albums/soloists' },
-  { title: 'Live Improvisations', cover: 'assets/images/live-improvisations.jpg', url: 'https://beneisenberger.bandcamp.com/albums/soloists' },
-  { title: 'Going', cover: 'assets/images/going.jpeg', url: 'https://beneisenberger.bandcamp.com/albums/soloists' }
+  { title: 'Screaming Plastic (Screaming Plastic)', year: '2019', cover: 'assets/images/screaming-plastic.jpg', url: 'https://screamingplastic.bandcamp.com/album/screaming-plastic-2' },
+  { title: 'Fast (Hussies)', year: '2019', cover: 'assets/images/fast.jpg', url: 'https://healthinspector.bandcamp.com/album/fast' },
+  { title: 'Three Islands', year: '2018', cover: 'assets/images/three-islands.jpg', url: 'https://beneisenberger.bandcamp.com/album/three-islands' },
+  { title: 'FiFi NoNo (FiFi NoNo)', year: '2018', cover: 'assets/images/fifi-nono.jpg', url: 'https://healthinspector.bandcamp.com/album/fifi-nono' },
+  { title: 'Nowhere (Hussies)', year: '2017', cover: 'assets/images/nowhere.jpg', url: 'https://hussies.bandcamp.com/album/nowhere' },
+  { title: 'Songs for the Anxious (FiFi NoNo)', year: '2017', cover: 'assets/images/songs-for-the-anxious.jpg', url: 'https://healthinspector.bandcamp.com/album/songs-for-the-anxious' },
+  { title: 'Live Improvisations II (Screaming Plastic)', year: '2017', cover: 'assets/images/live-improvisations-2.jpg', url: 'https://healthinspector.bandcamp.com/album/live-improvisations-2' },
+  { title: 'Live Improvisations (Screaming Plastic)', year: '2017', cover: 'assets/images/live-improvisations.jpg', url: 'https://healthinspector.bandcamp.com/album/live-improvisations' },
+  { title: 'Going (Hussies)', year: '2016', cover: 'assets/images/going.jpeg', url: 'https://healthinspector.bandcamp.com/album/going' }
 ];
 
 export const photos: { src: string; alt: string }[] = [
