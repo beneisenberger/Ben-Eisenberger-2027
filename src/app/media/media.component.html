@@ -1,0 +1,26 @@
+<div fxLayout="column" class="media-gallery">
+  <h2 style="text-align: center;">Discography</h2>
+
+  <div class="slider-shell" fxLayout="column" fxLayoutAlign="center center">
+    <div class="slider-frame">
+      <button type="button" class="slider-nav" (click)="previousImage()" aria-label="Previous image">&#10094;</button>
+
+      <img [src]="currentImage.image" [alt]="currentImage.title" class="slider-image"
+        (click)="onImageClick(currentIndex)" />
+
+      <button type="button" class="slider-nav" (click)="nextImage()" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <div class="slider-caption" fxLayout="column" fxLayoutAlign="center center">
+      <strong>{{ currentImage.title }}</strong>
+      <button type="button" class="listen-link" (click)="onImageClick(currentIndex)">Listen / View</button>
+    </div>
+
+    <div class="thumb-row" fxLayout="row wrap" fxLayoutAlign="center center">
+      <button type="button" *ngFor="let image of imageObject; let i = index" class="thumb-button"
+        [class.active]="i === currentIndex" (click)="selectImage(i)">
+        <img [src]="image.thumbImage" [alt]="image.title" />
+      </button>
+    </div>
+  </div>
+</div>
