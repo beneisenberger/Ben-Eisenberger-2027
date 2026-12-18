@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:Ben-Eisenberger-2026": "node dist/ben-eisenberger-2026/server/server.mjs"
+    "serve:ssr:Ben-Eisenberger-2026": "node dist/ben-eisenberger-2026/server/server.mjs",
+    "deploy:firebase": "ng build --configuration production && npx firebase-tools deploy --only hosting --project beneisenberger --non-interactive"
   },
   "private": true,
   "dependencies": {
@@ -25,6 +26,7 @@
     "@angular/router": "^19.0.0",
     "@angular/ssr": "^19.0.6",
     "express": "^4.18.2",
+    "ng-image-slider": "^8.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"

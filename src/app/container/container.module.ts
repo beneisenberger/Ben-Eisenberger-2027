@@ -1,5 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { NgModule } from '@angular/core';
+import { NgImageSliderModule } from 'ng-image-slider';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 
 import { MaterialModule } from '../material.module';
@@ -33,7 +34,8 @@ import { NewComponent } from '../new/new.component';
   imports: [
     CommonModule,
     BrowserAnimationsModule,
-    MaterialModule
+    MaterialModule,
+    NgImageSliderModule
   ],
   exports: [ContainerComponent]
 })

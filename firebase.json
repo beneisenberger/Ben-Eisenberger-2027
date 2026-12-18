@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "beneisenberger",
+    "public": "dist/ben-eisenberger-2026/browser",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 .container {
   padding: 2rem;
+  background: #602c31;
 }
 
 .image-container {
-  width: 50%;
   text-align: center;
 
   img {
@@ -12,14 +12,3 @@
   }
 }
 
-.text-container {
-  display: flex;
-  flex-direction: column;
-
-  p {
-    font-size: 20px;
-  }
-  a {
-    font-size: 24px;
-  }
-}
