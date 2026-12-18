@@ -43,9 +43,7 @@ export const photos: { src: string; alt: string }[] = [
   { src: 'assets/images/web/ben-2.jpg', alt: 'Ben Eisenberger' },
   { src: 'assets/images/web/ben-3.jpg', alt: 'Ben Eisenberger' },
   { src: 'assets/images/web/ben-4.jpg', alt: 'Ben Eisenberger' },
-  { src: 'assets/images/web/becg_02.jpg', alt: 'Ben Eisenberger Chamber Group' },
   { src: 'assets/images/web/titleimage-2.jpg', alt: 'Ben Eisenberger live' },
   { src: 'assets/images/web/titleimage-3.jpg', alt: 'Ben Eisenberger live' },
-  { src: 'assets/images/web/titleimage-4.jpg', alt: 'Ben Eisenberger live' },
   { src: 'assets/images/web/titleimage-6.jpg', alt: 'Ben Eisenberger live' }
 ];

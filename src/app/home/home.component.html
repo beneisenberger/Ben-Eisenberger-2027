@@ -69,18 +69,6 @@
       <p>No upcoming dates announced yet. Follow on
         <a [href]="links.instagram" target="_blank" rel="noopener">Instagram</a> for updates.</p>
     }
-
-    <h3>Past shows</h3>
-    @for (y of pastByYear; track y[0]; let first = $first) {
-      <details [open]="first">
-        <summary>{{ y[0] }}</summary>
-        <ul class="show-list">
-          @for (s of y[1]; track s) {
-            <li>{{ s }}</li>
-          }
-        </ul>
-      </details>
-    }
   </section>
 </main>
 
