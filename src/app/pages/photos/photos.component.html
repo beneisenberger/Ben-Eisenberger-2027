@@ -1,0 +1,17 @@
+<section class="wrap page">
+  <h2>Photos</h2>
+  <div class="photos">
+    @for (p of photos; track p.src) {
+    <button type="button" class="photo" (click)="lightboxPhoto = p" [attr.aria-label]="'Open photo: ' + p.alt">
+      <img [src]="p.src" [alt]="p.alt" loading="lazy" />
+    </button>
+    }
+  </div>
+</section>
+
+@if (lightboxPhoto) {
+<div class="lightbox" (click)="lightboxPhoto = null" role="dialog" aria-modal="true">
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+  <img [src]="lightboxPhoto.src" [alt]="lightboxPhoto.alt" (click)="$event.stopPropagation()" />
+</div>
+}

@@ -1,0 +1,15 @@
+<section class="wrap page">
+  <h2>Shows</h2>
+  <h3>Upcoming</h3>
+  @if (upcoming.length) {
+  <ul class="show-list">
+    @for (s of upcoming; track s) {
+    <li>{{ s.text }}</li>
+    }
+  </ul>
+  } @else {
+  <p>No upcoming dates announced yet. Follow on
+    <a [href]="links.instagram" target="_blank" rel="noopener">Instagram</a> for updates.
+  </p>
+  }
+</section>

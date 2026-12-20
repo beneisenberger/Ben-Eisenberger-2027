@@ -1,0 +1,34 @@
+@if (showChrome) {
+<header class="site-header">
+  <div class="wrap bar">
+    <div class="socials">
+      @for (s of socials; track s.key) {
+      <a [href]="s.url" target="_blank" rel="noopener" [attr.aria-label]="s.name">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icons[s.key]" /></svg>
+      </a>
+      }
+    </div>
+    <button type="button" class="menu-toggle" [class.open]="menuOpen" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen" aria-label="Menu">
+      {{ menuOpen ? '&times;' : '&#9776;' }}
+    </button>
+  </div>
+</header>
+
+@if (menuOpen) {
+<div class="overlay" (click)="closeMenu()">
+  <nav class="overlay-content">
+    @for (p of pages; track p.path) {
+    <a [routerLink]="p.path">{{ p.label }}</a>
+    }
+  </nav>
+</div>
+}
+}
+
+<router-outlet />
+
+@if (showChrome) {
+<footer class="site-footer">
+  <div class="wrap">© {{ year }} Ben Eisenberger</div>
+</footer>
+}

@@ -1,0 +1,32 @@
+<section class="wrap page">
+  <h2>Discography</h2>
+  <div class="releases">
+    @for (r of releases; track r.title) {
+    <div class="release">
+      <a [href]="r.url" target="_blank" rel="noopener">
+        <img [src]="r.cover" [alt]="r.title + ' cover art'" loading="lazy" />
+      </a>
+      <div class="info">
+        <span class="title">{{ r.title }}@if (r.year) { ({{ r.year }}) }</span>
+        <div class="icons">
+          @for (p of platformLinks(r); track p.key) {
+          <a [href]="p.url" target="_blank" rel="noopener" [attr.aria-label]="p.name" [title]="p.name">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icons[p.key]" /></svg>
+          </a>
+          }
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+  <h3>Also appears on</h3>
+  <ul class="also-list">
+    @for (r of otherReleases; track r.title) {
+    <li><a [href]="r.url" target="_blank" rel="noopener">{{ r.title }}</a>@if (r.year) { ({{ r.year }}) }</li>
+    }
+  </ul>
+  <p class="streaming">
+    Also on <a [href]="links.spotify" target="_blank" rel="noopener">Spotify</a> and
+    <a [href]="links.appleMusic" target="_blank" rel="noopener">Apple Music</a>.
+  </p>
+</section>

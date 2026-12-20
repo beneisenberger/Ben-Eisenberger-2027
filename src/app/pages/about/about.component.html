@@ -1,0 +1,21 @@
+<section class="hero">
+  <div class="hero-photo" role="img" aria-label="Ben Eisenberger playing harp"></div>
+  <div class="wrap">
+    <h1>Ben Eisenberger</h1>
+    <p>Guitarist, harpist &amp; songwriter from Omaha, Nebraska</p>
+    <a class="button" [href]="links.bandcamp" target="_blank" rel="noopener">Listen on Bandcamp</a>
+  </div>
+</section>
+
+<section class="wrap page">
+  <h2>About</h2>
+  @for (p of bio; track p) {
+  <p>{{ p }}</p>
+  }
+  <blockquote>
+    @for (p of quote.paragraphs; track p; let first = $first; let last = $last) {
+    <p>{{ first ? '“' : '' }}{{ p }}{{ last ? '”' : '' }}</p>
+    }
+    <cite>— {{ quote.source }}</cite>
+  </blockquote>
+</section>

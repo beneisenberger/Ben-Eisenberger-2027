@@ -1,0 +1,87 @@
+:host {
+  display: block;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(28, 11, 13, 0.92);
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    gap: 4px 20px;
+  }
+
+  .socials {
+    display: flex;
+    gap: 18px;
+
+    a {
+      color: var(--muted);
+      display: flex;
+
+      &:hover {
+        color: var(--text);
+      }
+    }
+
+    svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+    }
+  }
+
+  .menu-toggle {
+    background: none;
+    border: 0;
+    color: var(--text);
+    font-size: 48px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+
+    &.open {
+      font-size: 68px;
+    }
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .overlay-content a {
+    display: block;
+    padding: 8px;
+    text-align: center;
+    font-size: 36px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.3s;
+
+    &:hover {
+      color: var(--text);
+    }
+  }
+}
+
+.site-footer {
+  margin-top: 80px;
+  padding: 32px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
